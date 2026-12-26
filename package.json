@@ -1,0 +1,54 @@
+{
+  "name": "browser-audio-denoise",
+  "version": "1.0.0",
+  "description": "Zero-dependency browser & Node.js audio noise removal (RNNoise 48 kHz WASM + STFT DSP), Mid/Side vocal isolation, and 16-bit PCM WAV encoder.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./neural": "./src/neural.mjs",
+    "./dsp": "./src/dsp.mjs",
+    "./wav": "./src/wav.mjs",
+    "./presets": "./src/presets.mjs",
+    "./rnnoise.wasm": "./assets/rnnoise.wasm"
+  },
+  "files": [
+    "src/",
+    "assets/rnnoise.wasm",
+    "assets/rnnoise-model.json",
+    "bench/",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_LICENSES.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "bench": "node bench/benchmark.mjs"
+  },
+  "keywords": [
+    "rnnoise",
+    "wasm",
+    "webassembly",
+    "noise-reduction",
+    "audio-denoise",
+    "web-audio",
+    "dsp",
+    "fft",
+    "wav-encoder",
+    "vocal-isolation",
+    "browser-ai"
+  ],
+  "author": "CleanAudioTrack <contact@cleanaudiotrack.com>",
+  "license": "Apache-2.0",
+  "homepage": "https://cleanaudiotrack.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hongcsd/browser-audio-denoise.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hongcsd/browser-audio-denoise/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
