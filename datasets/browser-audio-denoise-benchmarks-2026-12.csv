@@ -1,0 +1,25 @@
+measured_date,scene_id,scene_name,workbench_mode,engine,intensity,strength_pct,sample_rate_hz,channels,duration_sec,original_floor_db,cleaned_floor_db,noise_reduction_db,avg_vad,elapsed_ms,realtime_factor,license,source_url
+2026-12-26,podcast-fan-hum,"Podcast Fan Hum",audio-noise,rnnoise-wasm-48k,light,45,24000,2,4.50,-17.8,-30.6,-12.8,0.537,95.3,47.2,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,podcast-fan-hum,"Podcast Fan Hum",audio-noise,quick-dsp-stft,light,45,24000,2,4.50,-17.8,-36.3,-18.5,,30.4,148.1,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,podcast-fan-hum,"Podcast Fan Hum",audio-noise,rnnoise-wasm-48k,medium,72,24000,2,4.50,-17.8,-36.4,-18.6,0.525,85.6,52.5,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,podcast-fan-hum,"Podcast Fan Hum",audio-noise,quick-dsp-stft,medium,72,24000,2,4.50,-17.8,-44.3,-26.5,,27.9,161.5,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,podcast-fan-hum,"Podcast Fan Hum",audio-noise,rnnoise-wasm-48k,studio,92,24000,2,4.50,-17.8,-48.5,-30.7,0.524,164.2,27.4,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,podcast-fan-hum,"Podcast Fan Hum",audio-noise,quick-dsp-stft,studio,92,24000,2,4.50,-17.8,-57.1,-39.3,,31.7,141.8,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,outdoor-wind-traffic,"Outdoor Wind & Traffic",video-noise,rnnoise-wasm-48k,light,45,24000,2,4.50,-12.8,-24.2,-11.5,0.152,81.8,55.0,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,outdoor-wind-traffic,"Outdoor Wind & Traffic",video-noise,quick-dsp-stft,light,45,24000,2,4.50,-12.8,-38.1,-25.3,,28.0,160.7,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,outdoor-wind-traffic,"Outdoor Wind & Traffic",video-noise,rnnoise-wasm-48k,medium,72,24000,2,4.50,-12.8,-30.7,-17.9,0.181,81.4,55.3,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,outdoor-wind-traffic,"Outdoor Wind & Traffic",video-noise,quick-dsp-stft,medium,72,24000,2,4.50,-12.8,-50.1,-37.3,,27.8,161.9,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,outdoor-wind-traffic,"Outdoor Wind & Traffic",video-noise,rnnoise-wasm-48k,studio,92,24000,2,4.50,-12.8,-42.0,-29.2,0.205,158.1,28.5,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,outdoor-wind-traffic,"Outdoor Wind & Traffic",video-noise,quick-dsp-stft,studio,92,24000,2,4.50,-12.8,-61.0,-48.2,,27.8,161.9,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,cafe-vlog-music,"Cafe Vlog Background Music",remove-music,rnnoise-wasm-48k,light,45,24000,2,4.50,-29.1,-40.6,-11.5,0.631,82.0,54.9,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,cafe-vlog-music,"Cafe Vlog Background Music",remove-music,quick-dsp-stft,light,45,24000,2,4.50,-29.1,-44.0,-14.9,,26.6,169.0,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,cafe-vlog-music,"Cafe Vlog Background Music",remove-music,rnnoise-wasm-48k,medium,72,24000,2,4.50,-29.1,-46.3,-17.2,0.633,80.7,55.8,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,cafe-vlog-music,"Cafe Vlog Background Music",remove-music,quick-dsp-stft,medium,72,24000,2,4.50,-29.1,-51.8,-22.7,,26.2,172.0,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,cafe-vlog-music,"Cafe Vlog Background Music",remove-music,rnnoise-wasm-48k,studio,92,24000,2,4.50,-29.1,-56.9,-27.9,0.625,157.7,28.5,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,cafe-vlog-music,"Cafe Vlog Background Music",remove-music,quick-dsp-stft,studio,92,24000,2,4.50,-29.1,-59.6,-30.6,,26.3,170.9,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,room-echo-hiss,"Room Echo & Hiss",voice-enhancer,rnnoise-wasm-48k,light,45,24000,2,4.50,-21.9,-31.9,-10.1,0.601,82.1,54.8,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,room-echo-hiss,"Room Echo & Hiss",voice-enhancer,quick-dsp-stft,light,45,24000,2,4.50,-21.9,-35.4,-13.5,,33.7,133.7,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,room-echo-hiss,"Room Echo & Hiss",voice-enhancer,rnnoise-wasm-48k,medium,72,24000,2,4.50,-21.9,-37.6,-15.8,0.589,82.1,54.8,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,room-echo-hiss,"Room Echo & Hiss",voice-enhancer,quick-dsp-stft,medium,72,24000,2,4.50,-21.9,-42.9,-21.0,,27.7,162.5,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,room-echo-hiss,"Room Echo & Hiss",voice-enhancer,rnnoise-wasm-48k,studio,92,24000,2,4.50,-21.9,-48.3,-26.4,0.591,160.1,28.1,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,room-echo-hiss,"Room Echo & Hiss",voice-enhancer,quick-dsp-stft,studio,92,24000,2,4.50,-21.9,-53.2,-31.3,,27.7,162.6,CC-BY-4.0,https://cleanaudiotrack.com/benchmarks

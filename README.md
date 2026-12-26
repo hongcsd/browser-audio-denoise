@@ -3,6 +3,8 @@
 Zero-dependency browser & Node.js audio noise removal library combining **Xiph.org RNNoise 48 kHz GRU (WebAssembly)**, **512-point STFT Quick DSP**, **Mid/Side center-vocal isolation**, and a spec-compliant **16-bit PCM RIFF/WAVE encoder**.
 
 - **Live browser workbench (zero upload, no login, works offline after model load):** https://cleanaudiotrack.com/
+- **Open CC BY 4.0 benchmark dataset (24 acoustic runs + 48 kHz RAM/speed CSV):** https://cleanaudiotrack.com/benchmarks (`datasets/`)
+- **npm package:** https://www.npmjs.com/package/browser-audio-denoise
 - **Dedicated local workflows:** [Video Noise Remover](https://cleanaudiotrack.com/remove-background-noise-from-video) · [Remove Background Music](https://cleanaudiotrack.com/remove-background-music-from-video) · [Vocal Isolation](https://cleanaudiotrack.com/vocal-remover) · [Voice Enhancer](https://cleanaudiotrack.com/audio-enhancer)
 
 ## Features

@@ -1,0 +1,7 @@
+measured_date,engine,intensity,strength_pct,sample_rate_hz,channels,duration_sec,decoded_float32_mb,wav16_export_mb,elapsed_ms,realtime_factor,runtime,license,source_url
+2026-12-26,rnnoise-wasm-48k,medium,72,48000,2,10,3.66,1.83,183.2,54.6,"Node v22.22.2 (darwin-arm64 V8 WASM)",CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,quick-dsp-stft,medium,72,48000,2,10,3.66,1.83,115.0,86.9,"Node v22.22.2 (darwin-arm64 V8 WASM)",CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,rnnoise-wasm-48k,medium,72,48000,2,30,10.99,5.49,558.5,53.7,"Node v22.22.2 (darwin-arm64 V8 WASM)",CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,quick-dsp-stft,medium,72,48000,2,30,10.99,5.49,339.5,88.4,"Node v22.22.2 (darwin-arm64 V8 WASM)",CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,rnnoise-wasm-48k,medium,72,48000,2,60,21.97,10.99,1122.9,53.4,"Node v22.22.2 (darwin-arm64 V8 WASM)",CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
+2026-12-26,quick-dsp-stft,medium,72,48000,2,60,21.97,10.99,673.4,89.1,"Node v22.22.2 (darwin-arm64 V8 WASM)",CC-BY-4.0,https://cleanaudiotrack.com/benchmarks
